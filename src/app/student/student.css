@@ -1,0 +1,145 @@
+/* ==========================================================================
+   STUDENT PORTAL SPECIFIC THEME
+   Style: Minimalist, elegant, soft modern colors (blue, purple, teal)
+   ========================================================================== */
+
+.student-theme {
+    /* Core Colors - Crisp White & Soft Grays */
+    --background: #ffffff;
+    --foreground: #0f172a;
+
+    --slate-950: #0f172a;
+    --slate-900: #1e293b;
+    --slate-800: #334155;
+    --slate-700: #475569;
+
+    /* Soft Modern Accents */
+    --accent-blue: #0ea5e9;
+    /* Bright teal-blue */
+    --accent-purple: #8b5cf6;
+    /* Soft purple */
+
+    /* Borders and Text */
+    --border-light: rgba(15, 23, 42, 0.08);
+    /* subtle dark border on white */
+    --text-primary: #0f172a;
+    --text-secondary: #64748b;
+}
+
+/* --------------------------------------------------------------------------
+   GLASSMORPHISM CARDS (Student Spec)
+   -------------------------------------------------------------------------- */
+.student-theme .glass-card {
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid var(--border-light);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 24px;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.03);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.student-theme .glass-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: rgba(14, 165, 233, 0.2);
+    box-shadow: 0 20px 40px -10px rgba(15, 23, 42, 0.08), 0 0 20px rgba(14, 165, 233, 0.05);
+    background: rgba(255, 255, 255, 0.95);
+}
+
+/* --------------------------------------------------------------------------
+   BUTTONS (SaaS Style)
+   -------------------------------------------------------------------------- */
+.student-theme .btn-premium {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    background-color: #0f172a;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.1);
+    border: none;
+}
+
+.student-theme .btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.25);
+    background-color: #1e293b;
+}
+
+.student-theme .btn-premium::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.15) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transform: scale(0.5);
+    pointer-events: none;
+}
+
+.student-theme .btn-premium:hover::after {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* GitHub Button */
+.student-theme .btn-github {
+    background-color: #24292F !important;
+    color: #ffffff !important;
+    border: 1px solid transparent !important;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(36, 41, 47, 0.1);
+}
+
+.student-theme .btn-github:hover:not(:disabled) {
+    background-color: #1a1e22 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(36, 41, 47, 0.3);
+}
+
+.student-theme .btn-github:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+/* Gmail Button */
+.student-theme .btn-gmail {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border: 1px solid rgba(15, 23, 42, 0.15) !important;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.student-theme .btn-gmail:hover:not(:disabled) {
+    border-color: rgba(15, 23, 42, 0.3) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+    background-color: #f8fafc !important;
+}
+
+.student-theme .btn-gmail:disabled {
+    opacity: 0.7;
+    cursor: wait;
+    background-color: #f1f5f9 !important;
+}
+
+/* --------------------------------------------------------------------------
+   TYPOGRAPHY & ACCENTS
+   -------------------------------------------------------------------------- */
+.student-theme .gradient-text-student {
+    background: linear-gradient(135deg, #0ea5e9 0%, #8b5cf6 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Clean transparent navbar */
+.student-theme .nav-glass {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-light);
+}

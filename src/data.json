@@ -1,0 +1,107 @@
+{
+  "jobs": [
+    {
+      "id": "job-1",
+      "title": "Développeur Laravel",
+      "company": "TechVanguard",
+      "duration": "3 semaines",
+      "description": "Nous recherchons un développeur Laravel passionné pour renforcer notre équipe.",
+      "keywords": [
+        "Laravel",
+        "PHP",
+        "MySQL",
+        "Vue.js"
+      ],
+      "status": "Active",
+      "matches": 42
+    }
+  ],
+  "candidates": [
+    {
+      "id": "student-1",
+      "name": "Alexandre Dupont",
+      "score": 95,
+      "match": "Match Exceptionnel",
+      "technos": [
+        "Laravel",
+        "PHP",
+        "Tailwind CSS"
+      ],
+      "metrics": {
+        "technical": 98,
+        "security": 85,
+        "scalability": 90,
+        "wcag": 92,
+        "performance": 95,
+        "quality": 88
+      },
+      "status": "Submitted",
+      "submissionDate": "2024-03-01T14:30:00Z",
+      "timeRemaining": "0h 0m"
+    },
+    {
+      "id": "student-2",
+      "name": "Sarah Benali",
+      "score": 88,
+      "match": "Très bon match",
+      "technos": [
+        "Laravel",
+        "React",
+        "PostgreSQL"
+      ],
+      "metrics": {
+        "technical": 90,
+        "security": 80,
+        "scalability": 85,
+        "wcag": 85,
+        "performance": 80,
+        "quality": 82
+      },
+      "status": "In Progress",
+      "submissionDate": null,
+      "timeRemaining": "4h 20m"
+    },
+    {
+      "id": "student-3",
+      "name": "Julien Morel",
+      "score": 75,
+      "match": "Bon potentiel",
+      "technos": [
+        "Laravel",
+        "Vue.js",
+        "Docker"
+      ],
+      "metrics": {
+        "technical": 75,
+        "security": 70,
+        "scalability": 65,
+        "wcag": 60,
+        "performance": 70,
+        "quality": 72
+      },
+      "status": "Not Started",
+      "submissionDate": null,
+      "timeRemaining": "48h 00m"
+    }
+  ],
+  "currentTest": {
+    "title": "Architecture Laravel & Sécurité",
+    "description": "Évaluation des compétences avancées en Laravel, sécurité des API et accessibilité.",
+    "deadline": "2024-03-05T23:59:59Z",
+    "selectedCount": 7,
+    "workflowStep": 3
+  },
+  "messages": [
+    {
+      "id": "msg-1",
+      "sender": "System",
+      "text": "Félicitations au Top 7 sélectionné pour le poste Laravel.",
+      "timestamp": "2024-03-01T10:00:00Z"
+    }
+  ],
+  "stats": {
+    "activeOffers": 1,
+    "totalCandidates": 50,
+    "pendingTests": 12
+  }
+}

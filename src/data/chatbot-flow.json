@@ -1,0 +1,101 @@
+{
+    "steps": [
+        {
+            "id": "WELCOME",
+            "progress": 0,
+            "question": "Salut ! Je suis ton assistant de profil IA. As-tu 2 minutes pour que je crée ton CV parfait ?",
+            "extractTo": null,
+            "options": [
+                {
+                    "label": "Oui, commençons !",
+                    "nextStep": "ASK_NAME"
+                },
+                {
+                    "label": "Comment ça marche ?",
+                    "nextStep": "EXPLAIN"
+                }
+            ]
+        },
+        {
+            "id": "EXPLAIN",
+            "progress": 0,
+            "question": "Je vais te poser 4 questions simples sur ton profil. Avec ça, je te génère un CV personnalisé pour les offres. Prêt ?",
+            "extractTo": null,
+            "options": [
+                {
+                    "label": "Allons-y",
+                    "nextStep": "ASK_NAME"
+                }
+            ]
+        },
+        {
+            "id": "ASK_NAME",
+            "progress": 25,
+            "question": "Parfait. Quel est ton prénom et ton nom ?",
+            "extractTo": "name",
+            "placeholder": "Ex: Alex Dupont",
+            "nextStep": "ASK_ROLE"
+        },
+        {
+            "id": "ASK_ROLE",
+            "progress": 50,
+            "question": "Enchanté {name} ! Quel métier recherches-tu principalement ?",
+            "extractTo": "role",
+            "placeholder": "Frontend, Développeur Java, Data Analyst...",
+            "options": [
+                {
+                    "label": "Frontend",
+                    "nextStep": "ASK_EXPERIENCE"
+                },
+                {
+                    "label": "Backend",
+                    "nextStep": "ASK_EXPERIENCE"
+                },
+                {
+                    "label": "Fullstack",
+                    "nextStep": "ASK_EXPERIENCE"
+                },
+                {
+                    "label": "Mobile (iOS/Android)",
+                    "nextStep": "ASK_EXPERIENCE"
+                }
+            ]
+        },
+        {
+            "id": "ASK_EXPERIENCE",
+            "progress": 65,
+            "question": "Super pour un poste {role}. Peux-tu me résumer brièvement une des tes expériences marquantes ou un de tes meilleurs projets ?",
+            "extractTo": "experience",
+            "placeholder": "J'ai développé une application de...",
+            "nextStep": "ASK_LINKS"
+        },
+        {
+            "id": "ASK_LINKS",
+            "progress": 80,
+            "question": "C'est un beau projet ! As-tu un lien vers ton portfolio ou GitHub pour que je l'ajoute ? (Tu peux juste taper 'Non')",
+            "extractTo": "links",
+            "placeholder": "https://github.com/...",
+            "nextStep": "ASK_SKILLS"
+        },
+        {
+            "id": "ASK_SKILLS",
+            "progress": 95,
+            "question": "Dernière étape ! Quelles sont tes 3 ou 4 technos préférées ?",
+            "extractTo": "skills",
+            "placeholder": "Ex: React, Node, AWS, Figma",
+            "nextStep": "FINISH"
+        },
+        {
+            "id": "FINISH",
+            "progress": 100,
+            "question": "C'est tout bon ! 🎉 J'ai finalisé ton profil IA. Souhaites-tu voir ton Dashboard ?",
+            "extractTo": null,
+            "options": [
+                {
+                    "label": "Aller au Dashboard",
+                    "action": "redirect_dashboard"
+                }
+            ]
+        }
+    ]
+}
